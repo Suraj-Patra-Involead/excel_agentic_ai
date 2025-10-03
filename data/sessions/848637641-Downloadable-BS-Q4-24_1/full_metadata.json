@@ -1,0 +1,26 @@
+{
+  "file_name": "848637641-Downloadable-BS-Q4-24_1.xlsx",
+  "sheets": [
+    "Sheet1"
+  ],
+  "tables": [
+    {
+      "table_id": 1,
+      "json_path": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\848637641-Downloadable-BS-Q4-24_1\\tables_json\\table_1.json",
+      "excel_range": null,
+      "sheet_name": "Sheet1"
+    },
+    {
+      "table_id": 2,
+      "json_path": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\848637641-Downloadable-BS-Q4-24_1\\tables_json\\table_2.json",
+      "excel_range": null,
+      "sheet_name": "Sheet1"
+    },
+    {
+      "table_id": 3,
+      "json_path": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\848637641-Downloadable-BS-Q4-24_1\\tables_json\\table_3.json",
+      "excel_range": null,
+      "sheet_name": "Sheet1"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "file_name": "Call-Center-Sentiment-Sample-Data.xlsx",
+  "sheets": [
+    "Call Center Data"
+  ],
+  "tables": [
+    {
+      "table_id": 1,
+      "json_path": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\Call-Center-Sentiment-Sample-Data\\tables_json\\table_1.json",
+      "excel_range": "B6:M76",
+      "sheet_name": "Call Center Data"
+    }
+  ]
+}

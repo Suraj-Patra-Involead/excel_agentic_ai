@@ -1,0 +1,20 @@
+{
+  "file_name": "workshop.xlsx",
+  "sheets": [
+    "Sheet1"
+  ],
+  "tables": [
+    {
+      "table_id": 1,
+      "json_path": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\workshop\\tables_json\\table_1.json",
+      "excel_range": null,
+      "sheet_name": "Sheet1"
+    },
+    {
+      "table_id": 2,
+      "json_path": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\workshop\\tables_json\\table_2.json",
+      "excel_range": "A1:AN50",
+      "sheet_name": "Sheet1"
+    }
+  ]
+}

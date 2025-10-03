@@ -1,0 +1,20 @@
+{
+  "file_name": "merged_excel_example.xlsx",
+  "sheets": [
+    "Merged Example"
+  ],
+  "tables": [
+    {
+      "table_id": 1,
+      "json_path": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\merged_excel_example\\tables_json\\table_1.json",
+      "excel_range": null,
+      "sheet_name": "Merged Example"
+    },
+    {
+      "table_id": 2,
+      "json_path": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\merged_excel_example\\tables_json\\table_2.json",
+      "excel_range": "A1:E8",
+      "sheet_name": "Merged Example"
+    }
+  ]
+}

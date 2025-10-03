@@ -1,0 +1,32 @@
+{
+  "34f96803-2e6a-42d2-9307-1e59322b1343": {
+    "status": "ready",
+    "file": "workshop.xlsx",
+    "session_dir": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\workshop",
+    "metadata": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\workshop\\full_metadata.json"
+  },
+  "c2bdc3c6-755b-432e-8656-fe828a125d9b": {
+    "status": "ready",
+    "file": "merged_excel_example.xlsx",
+    "session_dir": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\merged_excel_example",
+    "metadata": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\merged_excel_example\\full_metadata.json"
+  },
+  "5f410ef1-2698-4d86-967a-09db494a1106": {
+    "status": "ready",
+    "file": "Call-Center-Sentiment-Sample-Data.xlsx",
+    "session_dir": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\Call-Center-Sentiment-Sample-Data",
+    "metadata": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\Call-Center-Sentiment-Sample-Data\\full_metadata.json"
+  },
+  "c1e2455f-16ee-4eea-955e-3b0b491403f0": {
+    "status": "ready",
+    "file": "848637641-Downloadable-BS-Q4-24_1.xlsx",
+    "session_dir": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\848637641-Downloadable-BS-Q4-24_1",
+    "metadata": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\848637641-Downloadable-BS-Q4-24_1\\full_metadata.json"
+  },
+  "4a617139-3992-4785-a1bd-7abd6e7e8dda": {
+    "status": "ready",
+    "file": "sample_with_formulas.xlsx",
+    "session_dir": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\sample_with_formulas",
+    "metadata": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\sample_with_formulas\\full_metadata.json"
+  }
+}

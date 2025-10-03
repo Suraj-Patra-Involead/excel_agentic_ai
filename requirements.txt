@@ -1,0 +1,10 @@
+Flask
+openpyxl
+img2table[paddle]
+pdf2image
+pywin32
+Pillow
+pandas
+requests
+tabulate
+python-dotenv

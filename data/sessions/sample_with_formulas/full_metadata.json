@@ -1,0 +1,20 @@
+{
+  "file_name": "sample_with_formulas.xlsx",
+  "sheets": [
+    "Data"
+  ],
+  "tables": [
+    {
+      "table_id": 1,
+      "json_path": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\sample_with_formulas\\tables_json\\table_1.json",
+      "excel_range": null,
+      "sheet_name": "Data"
+    },
+    {
+      "table_id": 2,
+      "json_path": "C:\\Users\\SurajPatra\\Desktop\\FASTAPI\\Data_Agent\\project\\data\\sessions\\sample_with_formulas\\tables_json\\table_2.json",
+      "excel_range": "A1:Q51",
+      "sheet_name": "Data"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "table_id": 2,
+    "sheet_name": "Merged Example",
+    "excel_range": "A1:E8",
+    "bbox": null,
+    "source": "excel_unmatched"
+  },
+  "data": [
+    {
+      "0": "Sales Report 2025",
+      "1": "Sales Report 2025",
+      "2": "Sales Report 2025",
+      "3": "Sales Report 2025",
+      "4": "Sales Report 2025"
+    },
+    {
+      "0": "Region",
+      "1": "Quarter 1",
+      "2": "Quarter 1",
+      "3": "Quarter 2",
+      "4": "Quarter 2"
+    },
+    {
+      "0": "Region",
+      "1": "Sales",
+      "2": "Profit",
+      "3": "Sales",
+      "4": "Profit"
+    },
+    {
+      "0": "North",
+      "1": 1000,
+      "2": 200,
+      "3": 1200,
+      "4": 250
+    },
+    {
+      "0": "South",
+      "1": 2000,
+      "2": 400,
+      "3": 2400,
+      "4": 500
+    },
+    {
+      "0": "East",
+      "1": 3000,
+      "2": 600,
+      "3": 3600,
+      "4": 750
+    },
+    {
+      "0": "West",
+      "1": 4000,
+      "2": 800,
+      "3": 4800,
+      "4": 1000
+    },
+    {
+      "0": "Total",
+      "1": "Total",
+      "2": "Total",
+      "3": "",
+      "4": ""
+    }
+  ]
+}
